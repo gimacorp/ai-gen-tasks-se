@@ -31,7 +31,7 @@ Karim Gimadiev:
 
 ## Files
 
-- [`Research proposal.pdf`](Research proposal.pdf) — full text of the proposal.
+- [`research_proposal.pdf`](research_proposal.pdf) — full text of the proposal.
 
 ## Note
 
